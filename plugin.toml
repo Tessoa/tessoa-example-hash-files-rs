@@ -12,7 +12,7 @@ file = "dist/plugin.wasm"
 id = "hash-files"
 title = "Hash files"
 title-zh = "计算哈希"
-where = ["context-menu"]
+where = ["context-menu", "toolbar"]
 when = { min-selected = 1 }
 
 [[settings]]
